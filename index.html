@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>sayless – Your AI runs your Instagram</title>
+    <meta
+      name="description"
+      content="sayless connects Instagram to Claude and ChatGPT through MCP. Ask in one sentence: it answers comments in DMs, collects emails, clips raw videos into reels, schedules posts and shows what sold."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="sayless" />
+    <meta property="og:title" content="sayless – Your AI runs your Instagram" />
+    <meta
+      property="og:description"
+      content="sayless connects Instagram to Claude and ChatGPT through MCP. Ask in one sentence: it answers comments in DMs, collects emails, clips raw videos into reels, schedules posts and shows what sold."
+    />
+    <meta property="og:url" content="https://saylessapp.co/" />
+    <meta property="og:image" content="https://saylessapp.co/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="sayless logo: Comment the word. Say less." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://saylessapp.co/og.png" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/home.css" />
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <div class="wide">
+        <a class="brand" href="/"><img src="/icon.svg" alt="" />sayless</a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#claude">Claude &amp; MCP</a>
+          <a href="#features">Features</a>
+          <a href="#clips">Clips</a>
+          <a href="#pricing">Pricing</a>
+          <a class="btn btn-ink" href="mailto:contact@saylessapp.co?subject=sayless%20early%20access"
+            >Get early access</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero: AI first -->
+      <section class="wide hero2">
+        <div>
+          <span class="eyebrow"><span class="dot"></span>MCP connector for Claude &amp; ChatGPT</span>
+          <h1 class="display">Tell your AI. <span class="hl">sayless</span> does it.</h1>
+          <p class="lead">
+            sayless plugs your Instagram into Claude or ChatGPT. Ask in one sentence: it answers comments in
+            DMs, collects emails, turns raw videos into reels, schedules posts and tells you what sold.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-ink" href="mailto:contact@saylessapp.co?subject=sayless%20early%20access"
+              >Get early access →</a
+            >
+            <a class="btn btn-ghost" href="#claude">Connect Claude</a>
+          </div>
+          <p class="fine">
+            Use the AI you already pay for. Official Instagram API. You approve what publishes.
+          </p>
+        </div>
+
+        <div
+          class="aiwin"
+          id="aiwin"
+          aria-label="Example: one request to an AI assistant, carried out by sayless"
+        >
+          <div class="aiwin-bar">
+            <span class="lights"><i></i><i></i><i></i></span>Your AI assistant<span class="mcp"
+              >sayless · MCP</span
+            >
+          </div>
+          <div class="aiwin-body">
+            <div class="me">
+              “Make a reel from my raw video, post it Friday at 7 PM, and DM the guide to everyone who
+              comments GUIDE.”
+            </div>
+            <div class="tool"><i>✓</i><code>edit_video</code> Pauses cut, 9:16, captions added</div>
+            <div class="tool"><i>✓</i><code>schedule_post</code> Reel scheduled · Fri 7:00 PM</div>
+            <div class="tool"><i>✓</i><code>create_comment_automation</code> GUIDE → DM with your link</div>
+            <div class="tool"><i>✓</i><code>get_sales</code> Last reel brought $1,240 from DMs</div>
+            <div class="answer">
+              Done. Your reel goes out <strong>Friday at 7 PM</strong>, and anyone who comments GUIDE gets the
+              link in their DMs.
+            </div>
+          </div>
+          <button class="replay" type="button" id="replay-ai">Replay</button>
+        </div>
+      </section>
+
+      <div class="wide works" aria-label="Works with">
+        Works with <b>Claude Desktop</b><b>claude.ai</b><b>ChatGPT</b><b>Any MCP client</b>
+      </div>
+
+      <!-- Claude & MCP -->
+      <section class="wide" id="claude">
+        <h2 class="display">Built for Claude, through MCP</h2>
+        <div class="connect">
+          <div>
+            <p class="lead" style="margin: 0; text-align: left">
+              MCP is the standard way AI assistants connect to apps. sayless gives Claude 60+ tools: posts,
+              comment rules, DMs, contacts, stats, sales and video editing. No extra AI bill: it runs on your
+              own subscription.
+            </p>
+            <ol>
+              <li>
+                <div>
+                  <b>Add sayless to Claude</b
+                  ><span>A button for Claude Desktop, or a custom connector on claude.ai and ChatGPT.</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <b>Choose the access</b
+                  ><span>Full access, or read-only for stats. Revoke it any time.</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <b>Just ask</b><span>Everything Claude does shows up in sayless and can be undone.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <figure class="shot">
+            <div class="chrome"><i></i><i></i><i></i></div>
+            <img
+              src="/img/assistant.jpg"
+              width="1580"
+              height="380"
+              alt="sayless settings: Claude Desktop connected with full access"
+              loading="lazy"
+            />
+            <figcaption>Settings → AI assistant: Claude Desktop connected.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="shot showcase" style="margin-top: 48px">
+          <div class="chrome"><i></i><i></i><i></i></div>
+          <img
+            src="/img/home.jpg"
+            width="1600"
+            height="1000"
+            alt="sayless home: keyword comments, DMs sent, emails collected and customers over 30 days, with suggestions to ask your assistant"
+            loading="lazy"
+          />
+          <figcaption>
+            Home: from comments to customers, plus things to ask your assistant. Demo data.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Features with screenshots -->
+      <section class="wide" id="features">
+        <h2 class="display">Everything your AI can run</h2>
+        <div class="tabs" role="tablist" aria-label="Features">
+          <button role="tab" aria-selected="true" aria-controls="p-reply" id="t-reply">Comment → DM</button>
+          <button role="tab" aria-selected="false" aria-controls="p-inbox" id="t-inbox" tabindex="-1">
+            Inbox
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="p-plan" id="t-plan" tabindex="-1">
+            Calendar
+          </button>
+          <button role="tab" aria-selected="false" aria-controls="p-sell" id="t-sell" tabindex="-1">
+            Sales
+          </button>
+        </div>
+
+        <div class="panel wide-shot" role="tabpanel" id="p-reply" aria-labelledby="t-reply">
+          <div>
+            <h3>Every comment gets a DM in seconds.</h3>
+            <ul>
+              <li>Keywords on one post or all of them</li>
+              <li>Link buttons, varied public replies, followers-only</li>
+              <li>Instagram's limits respected for you</li>
+            </ul>
+            <div class="ask"><small>Ask Claude</small>“Send the menu to anyone who comments MENU.”</div>
+          </div>
+          <figure class="shot">
+            <img
+              src="/img/rules.jpg"
+              width="1600"
+              height="1000"
+              alt="Comment rules list with keywords, status and DMs sent"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <div class="panel wide-shot" role="tabpanel" id="p-inbox" aria-labelledby="t-inbox" hidden>
+          <div>
+            <h3>All your DMs, sorted for you.</h3>
+            <ul>
+              <li>One inbox for every account</li>
+              <li>Saved replies, tags and contacts you own</li>
+              <li>Broadcasts and follow-ups by tag</li>
+            </ul>
+            <div class="ask"><small>Ask Claude</small>“Who's waiting for an answer? Draft the replies.”</div>
+          </div>
+          <figure class="shot">
+            <img
+              src="/img/inbox.jpg"
+              width="1600"
+              height="1000"
+              alt="Inbox with conversations and a message thread"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <div class="panel wide-shot" role="tabpanel" id="p-plan" aria-labelledby="t-plan" hidden>
+          <div>
+            <h3>Plan the week, publish on time.</h3>
+            <ul>
+              <li>Calendar and queue, no post caps</li>
+              <li>One post to several networks, rules checked</li>
+              <li>Clients approve by link, for free</li>
+            </ul>
+            <div class="ask"><small>Ask Claude</small>“Plan next week's posts at our best times.”</div>
+          </div>
+          <figure class="shot">
+            <img
+              src="/img/calendar.jpg"
+              width="1600"
+              height="1000"
+              alt="Content calendar with scheduled posts"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <div class="panel wide-shot" role="tabpanel" id="p-sell" aria-labelledby="t-sell" hidden>
+          <div>
+            <h3>See which post paid for itself.</h3>
+            <ul>
+              <li>Connect Stripe or Shopify, read-only</li>
+              <li>Each order matched to its post, rule or DM</li>
+              <li>Revenue per conversation, not guesses</li>
+            </ul>
+            <div class="ask"><small>Ask Claude</small>“What sold the most this month, and why?”</div>
+          </div>
+          <figure class="shot">
+            <img
+              src="/img/sales.jpg"
+              width="1600"
+              height="1000"
+              alt="Sales page: revenue from social media and what brought each sale"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Clipping -->
+      <section class="wide" id="clips">
+        <div class="clip">
+          <div>
+            <h2 class="display">Raw video in. Reel out.</h2>
+            <p>
+              Drop a podcast, a live or a webinar, or ask your assistant. sayless finds its best moments and
+              clips each one into a ready-to-post reel, right on your computer.
+            </p>
+            <ul>
+              <li>Finds the best moments in videos up to 1 hour, scored and explained</li>
+              <li>You pick the clips, pauses are cut for you</li>
+              <li>Reframe to 9:16, 4:5 or 1:1</li>
+              <li>Captions in 7 languages, transcribed privately</li>
+              <li>5 caption looks, word-by-word highlight</li>
+              <li>The original stays untouched</li>
+            </ul>
+            <div class="ask">
+              <small>Ask Claude</small>“Find the 5 best clips in my podcast and make reels of the top 3.”
+            </div>
+          </div>
+          <figure class="shot">
+            <div class="chrome"><i></i><i></i><i></i></div>
+            <img
+              src="/img/clips.jpg"
+              width="1600"
+              height="1075"
+              alt="Find clips: two suggested moments from a long video, each with its time, score and reasons, ready to become reels"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- What followers see -->
+      <section class="wide follower">
+        <div>
+          <h2 class="display">What your followers see</h2>
+          <p class="lead" style="text-align: left; margin-left: 0">
+            A comment becomes a DM with the link, an email you keep, and a sale you can trace back to the
+            post.
+          </p>
+        </div>
+        <div class="demo" id="demo" aria-label="Example: a comment becomes a DM, an email and a sale">
+          <div class="demo-head">
+            <span class="avatar">YB</span>
+            <div>yourbrand <small>Reel · “5 hooks that sell”</small></div>
+          </div>
+          <ul class="steps">
+            <li class="step">
+              <span class="avatar b">M</span>
+              <div class="bubble comment"><b>maya.creates</b>guide 🙏</div>
+            </li>
+            <li class="step right">
+              <div class="bubble dm">
+                Here you go, Maya! Your free guide is one tap away.<br /><span class="link"
+                  >Get the guide</span
+                >
+              </div>
+            </li>
+            <li class="step">
+              <span class="avatar b">M</span>
+              <div class="bubble reply">maya@studio.co</div>
+            </li>
+            <li class="step">
+              <span class="chip"><span class="tick">✓</span>Email saved · tagged “guide”</span>
+            </li>
+            <li class="step">
+              <span class="chip sale"><strong>$49</strong> sale matched to this reel</span>
+            </li>
+          </ul>
+          <button class="replay" type="button" id="replay-demo">Replay</button>
+        </div>
+      </section>
+
+      <div class="wide">
+        <div class="trust">
+          <div><b>Official API only</b><span>Built on Meta's Instagram Platform API.</span></div>
+          <div><b>No password shared</b><span>You connect through Instagram's own login.</span></div>
+          <div><b>Encrypted tokens</b><span>Your access is encrypted at rest.</span></div>
+          <div><b>You stay in control</b><span>Your AI asks before anything publishes.</span></div>
+        </div>
+      </div>
+
+      <!-- Pricing -->
+      <section class="wide" id="pricing">
+        <h2 class="display">Simple pricing</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Solo</h3>
+            <p class="who">For a creator or a small business</p>
+            <p class="price">$29<small> / month</small></p>
+            <p class="year">or $290 / year (2 months free)</p>
+            <ul>
+              <li>Up to 3 connected accounts</li>
+              <li>Claude &amp; ChatGPT via MCP</li>
+              <li>Every feature, video clips included</li>
+            </ul>
+            <a
+              class="btn btn-ink"
+              href="mailto:contact@saylessapp.co?subject=sayless%20early%20access%20(Solo)"
+              >Get early access</a
+            >
+          </div>
+          <div class="plan pro">
+            <h3>Pro</h3>
+            <p class="who">For brands with several accounts</p>
+            <p class="price">$59<small> / month</small></p>
+            <p class="year">or $590 / year (2 months free)</p>
+            <ul>
+              <li>Up to 10 connected accounts</li>
+              <li>Claude &amp; ChatGPT via MCP</li>
+              <li>Every feature, video clips included</li>
+            </ul>
+            <a class="btn" href="mailto:contact@saylessapp.co?subject=sayless%20early%20access%20(Pro)"
+              >Get early access</a
+            >
+          </div>
+          <div class="plan">
+            <h3>Agency</h3>
+            <p class="who">For freelancers and agencies with clients</p>
+            <p class="price">$129<small> / month</small></p>
+            <p class="year">or $1,290 / year (2 months free)</p>
+            <ul>
+              <li>Up to 20 connected accounts</li>
+              <li>Claude &amp; ChatGPT via MCP</li>
+              <li>Every feature, video clips included</li>
+            </ul>
+            <a
+              class="btn btn-ink"
+              href="mailto:contact@saylessapp.co?subject=sayless%20early%20access%20(Agency)"
+              >Get early access</a
+            >
+          </div>
+        </div>
+        <div class="promises" aria-label="Our promises">
+          <span>No AI markup: use your own subscription</span>
+          <span>7-day free trial, $0 today</span>
+          <span>Your price never goes up</span>
+          <span>Refunds for unused days</span>
+          <span>No post caps</span>
+          <span>Approvers are free</span>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="wide" id="faq">
+        <h2 class="display">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is MCP?</summary>
+            <p>
+              The Model Context Protocol is the open standard AI assistants use to connect to apps. With it,
+              Claude (and ChatGPT) can use sayless's tools directly in your chat, with the access you choose.
+            </p>
+          </details>
+          <details>
+            <summary>Which assistants work with sayless?</summary>
+            <p>
+              Claude Desktop and claude.ai, ChatGPT, and any assistant that supports MCP connectors. You keep
+              your own subscription: we don't resell AI.
+            </p>
+          </details>
+          <details>
+            <summary>Can I use sayless without an AI assistant?</summary>
+            <p>Yes. Every feature works from the sayless app, with templates to get started.</p>
+          </details>
+          <details>
+            <summary>Is my Instagram account safe?</summary>
+            <p>
+              sayless only uses Meta's official Instagram Platform API, never your password, and follows
+              Instagram's limits on messages. No bots, no scraping, no automated likes or follows.
+            </p>
+          </details>
+          <details>
+            <summary>How does video clipping work?</summary>
+            <p>
+              sayless listens to the whole video on your computer and scores every complete moment on its
+              first line, its pace and its hesitations. You (or your AI) pick the clips; each one gets its
+              pauses cut, a new frame and captions, then lands in your media library, ready to post.
+            </p>
+          </details>
+          <details>
+            <summary>When can I start?</summary>
+            <p>
+              sayless is in private beta. Write to
+              <a href="mailto:contact@saylessapp.co?subject=sayless%20early%20access"
+                >contact@saylessapp.co</a
+              >
+              and we will send you an invite.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Final call to action -->
+      <section class="wide">
+        <div class="final">
+          <div class="sticker"><span class="cursor"></span>waitlist</div>
+          <h2 class="display">Say less. Let your AI sell.</h2>
+          <p>Get an invite to the private beta.</p>
+          <a class="btn btn-lime" href="mailto:contact@saylessapp.co?subject=sayless%20early%20access"
+            >Get early access →</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <div class="wide">
+      <footer>
+        <div class="links">
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/terms/">Terms of Service</a>
+          <a href="/data-deletion/">Data Deletion</a>
+          <a href="mailto:contact@saylessapp.co">contact@saylessapp.co</a>
+        </div>
+        <p>
+          sayless is a product of Growth Wizards LLC, 7901 4th St N, Ste 300, St. Petersburg, FL 33702, United
+          States.
+        </p>
+        <p>
+          Instagram is a trademark of Meta Platforms, Inc. Claude is a trademark of Anthropic. ChatGPT is a
+          trademark of OpenAI. sayless is not affiliated with or endorsed by them. Screenshots show demo data;
+          names and numbers in the examples are illustrative.
+        </p>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var nav = document.getElementById("nav");
+        function onScroll() {
+          nav.classList.toggle("scrolled", window.scrollY > 8);
+        }
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // Reveal items one after another (all at once when motion is reduced).
+        function sequence(items, start, gap) {
+          var timers = [];
+          return function play() {
+            timers.forEach(clearTimeout);
+            timers = [];
+            items.forEach(function (s) {
+              s.classList.remove("on");
+            });
+            items.forEach(function (s, i) {
+              if (reduce) s.classList.add("on");
+              else
+                timers.push(
+                  setTimeout(
+                    function () {
+                      s.classList.add("on");
+                    },
+                    start + i * gap,
+                  ),
+                );
+            });
+          };
+        }
+
+        var ai = sequence(
+          Array.prototype.slice.call(document.querySelectorAll("#aiwin .tool, #aiwin .answer")),
+          700,
+          900,
+        );
+        document.getElementById("replay-ai").addEventListener("click", ai);
+        ai();
+
+        var demoItems = Array.prototype.slice.call(document.querySelectorAll("#demo .step"));
+        var demo = sequence(demoItems, 300, 1000);
+        document.getElementById("replay-demo").addEventListener("click", demo);
+        // Play the follower demo when it scrolls into view.
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(
+            function (entries) {
+              if (entries[0].isIntersecting) {
+                demo();
+                io.disconnect();
+              }
+            },
+            { threshold: 0.4 },
+          );
+          io.observe(document.getElementById("demo"));
+        } else demo();
+
+        // Feature tabs (arrow keys move between tabs).
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+        function select(tab) {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute("aria-selected", on ? "true" : "false");
+            t.tabIndex = on ? 0 : -1;
+            document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+          });
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            select(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+            if (!d) return;
+            var next = tabs[(i + d + tabs.length) % tabs.length];
+            select(next);
+            next.focus();
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

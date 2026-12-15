@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <mask id="a" maskUnits="userSpaceOnUse" x="-5" y="-5" width="100" height="110">
+      <rect x="-5" y="-5" width="100" height="110" fill="#fff"/>
+      <path d="M42 52.0 H60.8 L82.4 41.2 L74 52.0 A12 12 0 0 1 86 64.0 V78.0 A12 12 0 0 1 74 90.0 H42 A12 12 0 0 1 30 78.0 V64.0 A12 12 0 0 1 42 52.0 Z" fill="#000" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="14" y="9" width="4.5" height="20" fill="#000"/>
+    </mask>
+    <mask id="b" maskUnits="userSpaceOnUse" x="-5" y="-5" width="100" height="110">
+      <rect x="-5" y="-5" width="100" height="110" fill="#fff"/>
+      <circle cx="46" cy="71" r="7" fill="#000"/><circle cx="60" cy="71" r="5" fill="#000"/><circle cx="72" cy="71" r="3.4" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="#0B0B14"/>
+  <g transform="translate(8.4 7.6) scale(0.3644)" fill="#FFFFFF">
+    <path d="M12 0 H44 A12 12 0 0 1 56 12 V26 A12 12 0 0 1 44 38 H25.200 L3.599 48.8 L12 38 A12 12 0 0 1 0 26 V12 A12 12 0 0 1 12 0 Z" mask="url(#a)"/>
+    <path d="M42 52.0 H60.8 L82.4 41.2 L74 52.0 A12 12 0 0 1 86 64.0 V78.0 A12 12 0 0 1 74 90.0 H42 A12 12 0 0 1 30 78.0 V64.0 A12 12 0 0 1 42 52.0 Z" mask="url(#b)"/>
+  </g>
+</svg>
